@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Vantu’s Cute Emergency 💖</title>
+<style>
+body {
+  background: linear-gradient(45deg, #ff9a9e, #fad0c4, #ffc3a0);
+  font-family: Comic Sans MS, cursive;
+  text-align: center;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+h1 {
+  margin-top: 60px;
+  font-size: 42px;
+  animation: float 2s ease-in-out infinite alternate;
+}
+
+@keyframes float {
+  from { transform: translateY(-10px); }
+  to { transform: translateY(10px); }
+}
+
+button {
+  padding: 15px 25px;
+  margin: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  background: white;
+  color: #ff6f91;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+#message {
+  margin-top: 30px;
+  font-size: 22px;
+  min-height: 60px;
+}
+
+footer {
+  margin-top: 60px;
+  font-size: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🚨 CUTENESS ALERT 🚨<br>Today Vantu Was Born 😤💖</h1>
+
+<button onclick="showMessage(1)">Click if you love cute things 🧸</button>
+<button onclick="showMessage(2)">Click if you secretly miss me 😏</button>
+<button onclick="showMessage(3)">Click if you're the cutest in Nepal 🫣</button>
+
+<div id="message"></div>
+
+<footer>
+<p id="finalMessage"></p>
+</footer>
+
+<script>
+function showMessage(num) {
+  let msg = document.getElementById("message");
+
+  if(num === 1) {
+    msg.innerHTML = "Of course you do. You're literally the CEO of cuteness 🧸💖";
+  }
+  if(num === 2) {
+    msg.innerHTML = "Don't lie. Belgium feels empty without your chaos 😌";
+  }
+  if(num === 3) {
+    msg.innerHTML = "Warning: Nepal cannot handle this level of beauty 🚨";
+  }
+
+  document.getElementById("finalMessage").innerHTML =
+    "Happy Birthday, Vantu 💖<br>Distance can't reduce anything.<br>You are still my favorite human in this entire world. 🇳🇵❤️";
+}
+</script>
+
+</body>
+</html>
